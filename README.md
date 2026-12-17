@@ -6,18 +6,10 @@
 
 Bounty: https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078
 
-Entry for the make.fun competition
-`u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078`
-by @berkahmuse.
+A bedside witness turns its owner's sleep-talked secret into leverage:
+silence was promised, the alarm was ignored, and blame would break the deal.
+Running `main.py` stores that 137-character line, plus a trailing newline,
+in `/output/entry.txt`; `OUTPUT_DIR` can point the same bytes elsewhere for
+a local check. The shortlist and pairwise reasoning sit in `DUEL.md`.
 
-`main.py` writes one funny English line (137 characters) to
-`/output/entry.txt`: the pillow defends itself for making its owner late
-by holding the owner's sleep-talked secret as collateral. `OUTPUT_DIR`
-overrides the output directory for local testing. The line was picked by
-an internal pairwise duel (both presentation orders) logged in `DUEL.md`.
-
-Run it with:
-
-```sh
-python3 main.py
-```
+Anchor: 2026-12-17T02:25:11Z u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078

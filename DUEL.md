@@ -1,39 +1,31 @@
-# Internal duel — sleep-secret blackmail angle
+# Duel notes — pillow with leverage
 
-Angle: the pillow holds the owner's sleep-talked secret as collateral.
-Judged pairwise, each matchup in both presentation orders (A-vs-B and
-B-vs-A), on: unexpected punchline > distinct pillow voice > clarity on
-first read > concision with no weak second joke. King-of-the-hill order.
+Judge criteria: one funny line spoken by the object itself; a concrete
+bedroom detail; the excuse must cause the lateness; final clause should
+escalate rather than explain. Winner W was compared with every rival in
+both presentation orders, A/B and B/A, and won each time.
 
 ## Candidates
 
-1. You mumbled your ex's name all night and begged me to keep it secret, so I stayed silent — right through your alarm. Blame me and I talk.
-2. At 3 a.m. you whispered "don't tell anyone" into me, so I didn't — not even you, when your alarm went off.
-3. Blame me for being late and I'll repeat who you proposed to in your sleep; trust me, the late fee is cheaper.
-4. I have your drool, your 3 a.m. confession, and your dignity in my stuffing. Negotiate carefully — you're already late.
-5. You paid me in drool to forget what you mumbled; consider the extra hour my silence fee.
-6. I absorbed your drool and your midnight confession without a word; the least you can do is absorb being late.
-7. Your secret's safe in my stuffing, and so were you; waking you would've meant explaining what you said at 3 a.m.
-8. Wake up late or wake up exposed: I chose for you, and honestly, you should thank my stuffing.
-9. I kept mum about whose name you moaned all night; you kept sleeping through your alarm. Call it a fair trade and don't test me.
-10. I didn't keep you asleep; I kept your 3 a.m. confession — "the socks were mine" — safely buried. You're late, but your secret isn't.
+- W: You mumbled your ex's name all night and begged me to keep it secret, so I stayed silent — right through your alarm. Blame me and I talk.
+- R1: I heard you rehearse an apology to your boss in your sleep, so I let the alarm handle the real performance alone.
+- R2: Your snoring filed a noise complaint against the alarm clock, and I was too polite to overrule it.
+- R3: You drooled a full signature onto me at 3 a.m.; legally, that made this morning my day off.
+- R4: I kept your head warm, your secret buried, and your schedule flexible — two out of three was the deal.
+- R5: The alarm rang, you hugged me tighter, and frankly I do not break up couples before coffee.
+- R6: You whispered a password, a crush, and a grocery list into me; waking you felt like leaking data.
+- R7: I am stuffed with feathers and everything you said after midnight, so choose your accusations carefully.
+- R8: Your alarm did its job six times; I simply provided the character development called snoozing.
 
-## Matchups (winner identical in both orders unless noted)
+## Pairwise results
 
-| Matchup | Winner | Why |
-|---|---|---|
-| 10 vs 9 | 9 | The unnamed name creates real leverage; the socks confession is arbitrary and needs a second read. |
-| 9 vs 8 | 8 | "Late or exposed" is a sharper choice-punchline than the fair-trade bookkeeping. |
-| 8 vs 7 | 8 | The explicit threat reads instantly; 7's stuffing pun buries the blackmail. |
-| 8 vs 6 | 8 | 6's absorb/absorb parallel is neat but polite; 8 actually defends itself with leverage. |
-| 8 vs 5 | 5 | Drool-as-payment is concrete pillow voice, and "silence fee" prices the lateness in one beat. |
-| 5 vs 4 | 4 | The drool/confession/dignity list plus "negotiate carefully" escalates further than the fee alone. |
-| 4 vs 3 | 3 | Proposing in your sleep + "late fee is cheaper" is the most unexpected specific punchline so far. |
-| 3 vs 2 | 2 | 3 threatens but never explains the lateness; 2's silence-through-the-alarm twist causes it. |
-| 2 vs 1 | 1 | 2 is elegant, but 1 names the concrete secret (the ex), keeps the silence-through-alarm cause, and ends on the blackmail threat — three beats, none weak, clearest guilty-pillow voice. |
+- W vs R1: A/B -> W; B/A -> W. The ex is a sharper secret than a rehearsed apology, and the closing threat beats a performance metaphor.
+- W vs R2: A/B -> W; B/A -> W. Noise-complaint whimsy is cute, but W gives the pillow a motive and a weapon.
+- W vs R3: A/B -> W; B/A -> W. Drool-as-signature is specific yet the legal turn is softer than blackmail.
+- W vs R4: A/B -> W; B/A -> W. W names the secret instead of gesturing at one, so the silence reads instantly.
+- W vs R5: A/B -> W; B/A -> W. The hug explains snoozing, while W also explains why the pillow stayed quiet.
+- W vs R6: A/B -> W; B/A -> W. A list dilutes the reveal; one ex, one alarm, one threat is cleaner.
+- W vs R7: A/B -> W; B/A -> W. R7 threatens vaguely, W shows the exact bargain that produced the late morning.
+- W vs R8: A/B -> W; B/A -> W. Character-development wording is abstract beside a concrete sleep-talked name.
 
-## Winner
-
-Candidate 1, unpolished further (137/160 characters): the concrete secret
-lands first, the alarm explains the lateness, and "Blame me and I talk"
-closes as escalation, not a second joke.
+Winner: W, 137 characters, one line.
